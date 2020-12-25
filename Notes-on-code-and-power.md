@@ -19,6 +19,7 @@ At the bottom of the window look for the thin blue info bar that contains 'progr
 This will show you what sketch file is selected i.e. Blink.ino
 1. click on the file name
 2. search bar opens at top of window
-3. type in name of file including type i.e. spaceship.ino // VSC will also suggest files with path
+3. type in name of file including type i.e. spaceship.ino
 4. select file // filename should change in info bar
-5. hit upload and check correct sketch is run
+5. hit upload, VSC will reopen search bar and suggest file including path
+6. select and hit upload again
