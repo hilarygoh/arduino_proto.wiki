@@ -11,7 +11,7 @@ digitalWrite(LED_BUILTIN, LOW);    // turn the LED off by making the voltage LOW
 # Pins
 Pin 1 & 2 used for comms with computer
 
-Pin 2> used for LEDS
+Pin >2 used for LEDS
 
 # To change sketch to be run (from VSCode)
 You have to tell VS Code which sketch to upload. 
