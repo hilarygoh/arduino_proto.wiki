@@ -12,6 +12,10 @@ This means I can run all the arduino projects (from the book) in VS Code.
 * C/C++ VS Code ext.
 * Arduino IDE
 
+Programmer: AVR ISP
+
+Board Config: Arduino Uno
+
 # Physical
 Arduino Starter Kit
 * Uno R3
