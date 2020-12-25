@@ -25,3 +25,8 @@ This will show you what sketch file is selected i.e. Blink.ino
 4. select file // filename should change in info bar
 5. hit upload, VSC will reopen search bar and suggest file including path
 6. select and hit upload again
+
+# Must have sketches in separate directories
+If more than one sketch is in the same directory i.e. Starter_Kit_Projects, then when you upload it will give error 'Exit with code=1'
+
+This is because it is using the void setup and loop from the previous sketch and won't compile properly. 
