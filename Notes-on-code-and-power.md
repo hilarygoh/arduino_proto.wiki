@@ -30,3 +30,10 @@ This will show you what sketch file is selected i.e. Blink.ino
 If more than one sketch is in the same directory i.e. Starter_Kit_Projects, then when you upload it will give error 'Exit with code=1'
 
 This is because it is using the void setup and loop from the previous sketch and won't compile properly. 
+
+# Using Serial Monitor
+Open the Serial Monitor using either the blue info bar>power connector icon, or in the drop down menu choose 'Serial Monitor'
+
+In the blue bar look for and click on 'Baud Rate', change to 9600 (default is 19200)
+
+Sensor values should now be printed to the 'output' console
