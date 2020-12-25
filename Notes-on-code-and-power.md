@@ -13,5 +13,12 @@ Pin 2 used for LEDS
 
 # Run new code from VS output window
 You have to tell VS Code which sketch to upload. 
+
 At the bottom of the window look for the thin blue info bar that contains 'programming language, board type, com# etc'
+
 This will show you what sketch file is selected i.e. Blink.ino
+1. click on the file name
+2. search bar opens at top of window
+3. type in name of file including type i.e. spaceship.ino // VSC will also suggest files with path
+4. select file // filename should change in info bar
+5. hit upload and check correct sketch is run
