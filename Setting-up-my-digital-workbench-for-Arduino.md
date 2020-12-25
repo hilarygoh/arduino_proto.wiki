@@ -15,5 +15,6 @@ Arduino Starter Kit
 
 # Tuts/Links
 [Set up VS Code for Arduino](https://maker.pro/arduino/tutorial/how-to-set-up-visual-studio-code-for-arduino)
+
 [Using VS Code for Arduino](https://maker.pro/arduino/tutorial/how-to-use-visual-studio-code-for-arduino)
 
