@@ -11,7 +11,7 @@ Pin 1 & 2 used for comms with computer
 
 Pin 2 used for LEDS
 
-# Run new code from VS output window
+# To change sketch to be run (from VSCode)
 You have to tell VS Code which sketch to upload. 
 
 At the bottom of the window look for the thin blue info bar that contains 'programming language, board type, com# etc'
