@@ -9,10 +9,11 @@ This means I can run all the arduino projects, from the Arduino Starter Kit Proj
 ## Digital
 * Win10
 * VS Code
-* Git
+* GitHub ext.
 * Arduino VS Code ext.
 * C/C++ VS Code ext.
 * Arduino IDE
+![zdfgdg](C:\Users\Fortunian\Documents\Arduino)
 
 Programmer: AVR ISP
 
