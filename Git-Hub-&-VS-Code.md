@@ -1,5 +1,8 @@
 Install the following;
-* Git for Windows
+
+Git for Windows
 [link here](https://git-scm.com/download/win)
-* Github extension from VS Code marketplace
-** recom
+
+Github extensions from VS Code marketplace
+* GitHub Pull Requests and Issues (recommended)
+
