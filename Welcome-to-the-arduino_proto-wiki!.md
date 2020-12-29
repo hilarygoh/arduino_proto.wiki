@@ -13,7 +13,6 @@ This means I can run all the arduino projects, from the Arduino Starter Kit Proj
 * Arduino VS Code ext.
 * C/C++ VS Code ext.
 * Arduino IDE
-![zdfgdg](C:\Users\Fortunian\Documents\Arduino)
 
 Programmer: AVR ISP
 
