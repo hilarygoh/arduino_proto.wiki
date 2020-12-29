@@ -11,6 +11,7 @@ This means I can run all the arduino projects, from the Arduino Starter Kit Proj
 * Arduino VS Code ext.
 * C/C++ VS Code ext.
 * Arduino IDE
+* [Arduino Libraries](http://www.arduino.cc/en/Guide/Libraries)
 
 Programmer: AVR ISP
 
