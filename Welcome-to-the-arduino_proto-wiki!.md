@@ -32,5 +32,8 @@ Arduino Starter Kit
 
 [Using Git](https://git-scm.com/docs/gittutorial)
 
+[Installing Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 [Set up VS Code & Git](https://code.visualstudio.com/docs/editor/github)
+*install the extension from the market place
+
 
