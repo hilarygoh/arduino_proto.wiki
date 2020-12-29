@@ -6,3 +6,9 @@ Git for Windows
 Github extensions from VS Code marketplace
 * GitHub Pull Requests and Issues (recommended)
 
+
+***
+
+some messiness in setup & config - issues with  
+
+***
