@@ -6,7 +6,7 @@ This means I can run all the arduino projects (from the book) in VS Code.
 
 ***
 
-## # Digital
+## Digital
 * Win10
 * VS Code
 * Git
@@ -18,12 +18,19 @@ Programmer: AVR ISP
 
 Board Config: Arduino Uno
 
-## # Physical
+## Physical
 Arduino Starter Kit
 * Uno R3
 * projects book
 
-## # Tuts/Links
+## Tuts/Links
 [Set up VS Code for Arduino](https://maker.pro/arduino/tutorial/how-to-set-up-visual-studio-code-for-arduino)
 
 [Using VS Code for Arduino](https://maker.pro/arduino/tutorial/how-to-use-visual-studio-code-for-arduino)
+
+[Version Control](https://code.visualstudio.com/docs/editor/versioncontrol)
+
+[Using Git](https://git-scm.com/docs/gittutorial)
+
+[Set up VS Code & Git](https://code.visualstudio.com/docs/editor/github)
+
