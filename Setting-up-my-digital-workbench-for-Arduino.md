@@ -1,5 +1,3 @@
-# Setting up my digital workbench for Arduino
-
 All the things I need to setup my digital workbench.
 
 This means I can run all the arduino projects, from the Arduino Starter Kit Projects Book, in VS Code. 
