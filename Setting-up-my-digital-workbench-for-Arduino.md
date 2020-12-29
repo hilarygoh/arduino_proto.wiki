@@ -1,4 +1,4 @@
-Welcome to the arduino_proto wiki!
+
 All the things I need to setup my digital workbench.
 
 This means I can run all the arduino projects (from the book) in VS Code. 
