@@ -15,11 +15,13 @@ see link for code
  - use serial monitor to get value, 500
 3. added the following to turn on the LED
 
-`    // determine if voltage is low, turn on Blue LED`
+```
+// determine if voltage is low, turn on Blue LED`
     `float value = (((InternalReferenceVoltage * 1024L) / analogRead(0)) + 5L) / 10L;`
     `if (value < 600) {`
                 `digitalWrite(5, HIGH);`
     `}`
     `else {`
                 `digitalWrite(5, LOW);`
-    `}`
+    `}
+```
