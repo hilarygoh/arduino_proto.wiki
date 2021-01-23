@@ -13,7 +13,7 @@ see link for code
  - add wire from AREF to +ve
  - add reading from above
  - use serial monitor to get value, 500
-3.added the following to turn on the LED
+3. added the following to turn on the LED
 
     // determine if voltage is low, turn on Blue LED
     float value = (((InternalReferenceVoltage * 1024L) / analogRead(0)) + 5L) / 10L;
