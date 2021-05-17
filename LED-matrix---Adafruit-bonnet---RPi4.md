@@ -8,9 +8,15 @@ PWM bits = 7
 
 
 ./led-image-viewer  -f 
+
 --led-gpio-mapping=adafruit-hat-pwm 
+
 --led-gpio-mapping=adafruit-hat 
+
 --led-brightness=30  
+
 --led-pwm-lsb-nanoseconds=500  
+
 --led-pwm-bits=6 
+
 ~/Pictures/320_day_lava.gif 
